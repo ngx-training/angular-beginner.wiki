@@ -6,7 +6,7 @@
 
 <mat-toolbar color="primary">
   <mat-icon (click)="sideNav.toggle()">{{ sideNav.opened ? 'menu_open' : 'menu' }}</mat-icon>
-  <span class="toolbar-title">EffCom AG</span>
+  <span class="toolbar-title">My App Title</span>
 </mat-toolbar>
 <mat-sidenav-container class="sidenav-container">
   <mat-sidenav #sideNav mode="side" class="sidenav">
