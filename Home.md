@@ -2,6 +2,7 @@
 
 - [Demo REST API](./demo-rest-api)
 - [HTTP Übungen](./http-exercises)
+- [Routing Übung](./routing-exercise)
 - [Template Driven Forms](./template-driven-forms)
 - [Reactive Forms](./reactive-forms)
 
