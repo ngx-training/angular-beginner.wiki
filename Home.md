@@ -5,6 +5,8 @@
 - [Routing Übung](./routing-exercise)
 - [Template Driven Forms](./template-driven-forms)
 - [Reactive Forms](./reactive-forms)
+- [Directives](./directives)
+- [Pipes](./pipes)
 
 # Add Matrial Design Template
 
